@@ -14,7 +14,7 @@ dependencyManagement {
     dependencies {
         dependency 'jakarta.activation:jakarta.activation-api:2.1.4'
         dependency 'com.sun.mail:jakarta.mail:2.0.2'
-        dependency 'jakarta.xml.bind:jakarta.xml.bind-api:4.0.5'
+        dependency 'jakarta.xml.bind:jakarta.xml.bind-api:4.0.6'
         dependency 'org.glassfish.jaxb:jaxb-core:4.0.9'
         dependency 'org.glassfish.jaxb:jaxb-runtime:4.0.9'
         dependency 'jakarta.annotation:jakarta.annotation-api:3.0.0'
