@@ -142,7 +142,7 @@
         <angus-activation.version>2.0.3</angus-activation.version>
         <jakarta.xml.bind-api.version>4.0.6</jakarta.xml.bind-api.version>
         <jakarta-jaxb-core.version>4.0.9</jakarta-jaxb-core.version>
-        <jakarta-jaxb-runtime.version>4.0.9</jakarta-jaxb-runtime.version>
+        <jakarta-jaxb-runtime.version>4.0.10</jakarta-jaxb-runtime.version>
         <jakarta.annotation-api.version>3.0.0</jakarta.annotation-api.version>
         <jakarta.persistence-api.version>3.2.0</jakarta.persistence-api.version>
         <jakarta.xml.ws-api.version>4.0.3</jakarta.xml.ws-api.version>
