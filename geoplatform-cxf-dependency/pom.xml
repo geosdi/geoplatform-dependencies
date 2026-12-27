@@ -249,8 +249,8 @@
         <cxf-version>4.2.5</cxf-version>
         <xmlsec-version>4.0.4</xmlsec-version>
         <wss4j-version>4.0.3</wss4j-version>
-        <fastinfoset-version>2.1.1</fastinfoset-version>
-        <cxf-rt-rs-service-description-swagger.version>3.6.13</cxf-rt-rs-service-description-swagger.version>
+        <fastinfoset-version>2.1.2</fastinfoset-version>
+        <cxf-rt-rs-service-description-swagger.version>3.6.14</cxf-rt-rs-service-description-swagger.version>
         <bouncycastle-version>1.87</bouncycastle-version>
     </properties>
 
