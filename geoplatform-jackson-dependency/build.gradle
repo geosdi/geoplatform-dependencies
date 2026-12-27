@@ -15,8 +15,8 @@ ext {
     woodstoxCoreVersion = "7.3.0";
     aaltoXmlVersion = "1.4.0";
     javaUUIDGeneatorVersion = "5.2.0"
-    jtoonVersion = "3.0.0"
-    jackson2Version = "2.23.0"
+    jtoonVersion = "3.0.2"
+    jackson2Version = "2.23.1"
 }
 
 dependencyManagement {
