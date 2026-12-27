@@ -87,9 +87,8 @@
       "groupName": "build"
     },
     {
-      "description": "Elasticsearch: il passaggio da 7 a 9 si fa a mano sul ramo elasticsearch-9; Renovate propone solo minor e patch della linea in uso",
-      "matchPackageNames": ["org.elasticsearch:**", "co.elastic.clients:**"],
-      "matchUpdateTypes": ["major"],
+      "description": "Elasticsearch: fermo, nessun aggiornamento (nemmeno minor e patch) finché è in corso il passaggio alla versione 8, che si fa a mano. Togliere la regola a migrazione finita",
+      "matchPackageNames": ["org.elasticsearch:**", "org.elasticsearch.**", "co.elastic.clients:**"],
       "enabled": false
     },
     {
