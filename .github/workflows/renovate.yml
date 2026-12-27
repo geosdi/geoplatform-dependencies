@@ -31,4 +31,6 @@ jobs:
           RENOVATE_ONBOARDING: "false"
           RENOVATE_REQUIRE_CONFIG: required
           RENOVATE_BINARY_SOURCE: global
+          # senza il permesso Renovate non lancia «gradle wrapper»: cambierebbe solo gradle-wrapper.properties
+          RENOVATE_ALLOWED_UNSAFE_EXECUTIONS: '["gradleWrapper"]'
           LOG_LEVEL: info

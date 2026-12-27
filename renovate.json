@@ -98,6 +98,11 @@
       "enabled": false
     },
     {
+      "description": "gt-gml è fermo alla 2.5.5, che nel repository di OSGeo non ha maven-metadata.xml: Renovate non può elencarne le versioni e segnalerebbe l'errore a ogni giro",
+      "matchPackageNames": ["org.geotools:gt-gml"],
+      "enabled": false
+    },
+    {
       "description": "Action dei workflow (e versione di Renovate del workflow renovate): un gruppo",
       "matchManagers": ["github-actions"],
       "groupName": "pipeline"

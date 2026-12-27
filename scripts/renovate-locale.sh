@@ -71,6 +71,7 @@ docker run --rm \
   -e RENOVATE_ONBOARDING=false \
   "$@" \
   -e RENOVATE_BINARY_SOURCE=global \
+  -e RENOVATE_ALLOWED_UNSAFE_EXECUTIONS='["gradleWrapper"]' \
   -e LOG_LEVEL=info \
   "$immagine" > "$log" 2>&1 || { tail -n 30 "$log"; [ -z "${SALVA_LOG:-}" ] || cp "$log" "$SALVA_LOG"; exit 1; }
 
