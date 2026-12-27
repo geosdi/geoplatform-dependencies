@@ -5,7 +5,7 @@ name: Notifiche dei commit
 
 on:
   push:
-    # i rami renovate/ no: la mail arriva quando la pull request si unisce su master
+    # i rami renovate/ no: la mail arriva quando la pull request si unisce su main
     branches: ['**', '!renovate/**']
 
 permissions: {}

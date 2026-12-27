@@ -9,6 +9,11 @@ Hibernate Validator, CXF, ...). La build esiste sia con Maven (`pom.xml`) sia co
 - `upstream`: `geosdi/geoplatform-dependencies`, il progetto del gruppo.
 - `origin`: il fork personale.
 
+## Rami
+
+- `main`: il ramo principale, `2.1-SNAPSHOT` (fino al 2026-12-27 si chiamava `spring-upgrade`).
+- `2.0.x`: la linea `2.0.2-SNAPSHOT` (il vecchio `master`).
+
 ## All'inizio di ogni sessione
 
 - **Aggiornamenti delle versioni**: le versioni nuove le propone Renovate (`renovate.json`, workflow
@@ -25,14 +30,14 @@ Hibernate Validator, CXF, ...). La build esiste sia con Maven (`pom.xml`) sia co
     GeoTools 35.2, Jackson 3.3.0, CXF 4.2.4, Hibernate Validator 9.2.0.Final, JUnit 6.1.3,
     Elasticsearch 7.17.29, Gradle 9.9.2.
   - Rimandati: Elasticsearch 9 si fa a mano sul ramo `elasticsearch-9`; la sua major è esclusa da
-    Renovate. Per ora master non si tocca: Renovate si lancia a mano con
-    `sh scripts/renovate-locale.sh` (prova, niente su GitHub) o `sh scripts/renovate-locale.sh vai` (PR
-    verso `spring-upgrade`), token dal login di `gh`, Docker acceso prima e spento dopo. Il calendario del
-    workflow `renovate` si accende da solo quando i suoi file arrivano su master.
+    Renovate. Il calendario del workflow `renovate` gira da `main`, il ramo predefinito (serve il segreto
+    `RENOVATE_TOKEN`). Si può lanciare anche a mano con `sh scripts/renovate-locale.sh` (prova, niente su
+    GitHub) o `sh scripts/renovate-locale.sh vai` (PR verso `main`), token dal login di `gh`, Docker acceso prima
+    e spento dopo.
   - Da sistemare a mano: `org.geotools:gt-gml` 2.5.5 (solo nel `pom.xml` di GeoTools, non nel
     `build.gradle`) non esiste in nessun repository e Renovate non lo trova.
   - Dependabot: sul progetto del gruppo sono attivi gli aggiornamenti di sicurezza di Dependabot (PR
-    vecchie #19 e #20). Quando Renovate arriva su master conviene tenerne uno solo.
+    vecchie #19 e #20). Ora che Renovate è sul ramo predefinito conviene tenerne uno solo.
 
 ## Commit
 

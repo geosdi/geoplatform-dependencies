@@ -1,11 +1,11 @@
-# Build Maven e Gradle su ogni pull request verso master o spring-upgrade, comprese quelle di Renovate
+# Build Maven e Gradle su ogni pull request verso main o 2.0.x, comprese quelle di Renovate
 # (anche lanciato a mano con scripts/renovate-locale.sh): le due build devono restare valide e allineate
 # (CLAUDE.md).
 name: build
 
 on:
   pull_request:
-    branches: [master, spring-upgrade]
+    branches: [main, 2.0.x]
 
 permissions:
   contents: read

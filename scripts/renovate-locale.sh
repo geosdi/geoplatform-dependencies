@@ -1,7 +1,7 @@
 #!/bin/sh
-# Renovate lanciato a mano dal proprio computer, in Docker, sul progetto del gruppo, con un ramo base diverso
-# da master (CLAUDE.md, «Aggiornamenti delle versioni»). Serve finché renovate.json e il workflow renovate non
-# sono su master: GitHub fa partire il calendario solo dai workflow di master.
+# Renovate lanciato a mano dal proprio computer, in Docker, sul progetto del gruppo, con un ramo base a scelta
+# (CLAUDE.md, «Aggiornamenti delle versioni»). Il calendario parte dal workflow renovate su main; lo script
+# serve per provare o per lanciarlo su un altro ramo.
 #
 #   sh scripts/renovate-locale.sh [prova|vai] [<ramo base>]
 #
@@ -18,7 +18,7 @@
 set -eu
 
 modo="${1:-prova}"
-ramo="${2:-spring-upgrade}"
+ramo="${2:-main}"
 repo="geosdi/geoplatform-dependencies"
 
 case "$modo" in
