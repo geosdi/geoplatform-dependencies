@@ -13,8 +13,8 @@ ext {
     cxfVersion = "4.2.5";
     wss4jVersion = "4.0.3";
     xmlSecVersion = "4.0.4";
-    fastInfosetVersion = "2.1.1";
-    cxfServiceDescriptionSwaggerVersion = "3.6.13";
+    fastInfosetVersion = "2.1.2";
+    cxfServiceDescriptionSwaggerVersion = "3.6.14";
     bouncyCastleVersion = "1.87";
 }
 
