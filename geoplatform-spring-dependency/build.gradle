@@ -28,7 +28,7 @@ ext {
     springVersion = "7.1.1";
     springSecurityVersion = "7.2.1";
     springBatchVersion = "6.1.1";
-    springOpenApiVersion = "3.3.0";
+    springOpenApiVersion = "3.3.1";
     springBootVersion = "4.2.1";
 }
 
